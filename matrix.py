@@ -7,11 +7,24 @@ def create_matrix() -> Dict:
     distro = {"os_key": "debian-13", "os": "debian", "codename": "trixie"}
 
     # (qbittorrent_version, libtorrent_version)
+    # v1 stays on 1.2.20; v2 uses the newest libtorrent 2.x published with that qBittorrent release.
     builds: List[Tuple[str, str]] = [
+        ("5.3.1", "1.2.20"),
+        ("5.3.1", "2.1.3"),
+        ("5.3.0", "1.2.20"),
+        ("5.3.0", "2.1.3"),
+        ("5.2.4", "1.2.20"),
+        ("5.2.4", "2.0.15"),
         ("5.2.3", "1.2.20"),
         ("5.2.3", "2.0.14"),
-        ("5.1.4", "2.0.11"),
+        ("5.2.2", "1.2.20"),
+        ("5.2.2", "2.0.13"),
+        ("5.2.1", "1.2.20"),
+        ("5.2.1", "2.0.13"),
+        ("5.2.0", "1.2.20"),
+        ("5.2.0", "2.0.12"),
         ("5.1.4", "1.2.20"),
+        ("5.1.4", "2.0.11"),
     ]
 
     matrix = []
